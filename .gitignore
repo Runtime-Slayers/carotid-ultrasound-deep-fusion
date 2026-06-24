@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+.venv_pdf/
+
+# Data and Outputs (CUBS Dataset)
+DATASET*/
+ClinicalDatabase*/
+IMAGES/
+SEGMENTATIONS/
+*.csv
+*.xlsx
+*.tiff
+*.png
+*.jpg
+*.zip
+
+# IDEs
+.ipynb_checkpoints/
+.DS_Store

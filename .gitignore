@@ -10,18 +10,25 @@ ENV/
 env/
 .venv_pdf/
 
-# Data and Outputs (CUBS Dataset)
+# Data and Outputs (CUBS Dataset & Generated Runs)
 DATASET*/
 ClinicalDatabase*/
 IMAGES/
 SEGMENTATIONS/
+CF/
+outputs/
 *.csv
 *.xlsx
 *.tiff
-*.png
-*.jpg
 *.zip
+*.pth
+*.pt
 
-# IDEs
+# Secrets & Environment
+.env
+.env.*
+
+# IDEs & OS
 .ipynb_checkpoints/
 .DS_Store
+Icon?

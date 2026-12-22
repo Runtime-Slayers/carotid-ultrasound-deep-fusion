@@ -1,5 +1,25 @@
 # Multimodal Neuro-Vascular Symbiotic Transformer (NVST-Ultra & Omni)
 
+<!-- STANDARDS_BADGES_START -->
+[![CI](https://github.com/Runtime-Slayers/carotid-ultrasound-deep-fusion/actions/workflows/ci.yml/badge.svg)](https://github.com/Runtime-Slayers/carotid-ultrasound-deep-fusion/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/Runtime-Slayers/carotid-ultrasound-deep-fusion/actions/workflows/codeql.yml/badge.svg)](https://github.com/Runtime-Slayers/carotid-ultrasound-deep-fusion/actions/workflows/codeql.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Runtime-Slayers/carotid-ultrasound-deep-fusion/badge)](https://scorecard.dev/viewer/?uri=github.com/Runtime-Slayers/carotid-ultrasound-deep-fusion)
+[![fair-software.eu (3/5)](https://img.shields.io/badge/fair--software.eu-%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8B%20%20%E2%97%8F%20%20%E2%97%8B-yellow)](https://fair-software.eu)
+[![REUSE status](https://api.reuse.software/badge/github.com/Runtime-Slayers/carotid-ultrasound-deep-fusion)](https://api.reuse.software/info/github.com/Runtime-Slayers/carotid-ultrasound-deep-fusion)
+[![codecov](https://codecov.io/gh/Runtime-Slayers/carotid-ultrasound-deep-fusion/graph/badge.svg)](https://codecov.io/gh/Runtime-Slayers/carotid-ultrasound-deep-fusion)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Runtime-Slayers/carotid-ultrasound-deep-fusion/blob/main/NVST_Omni_Radiomics_Fusion.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Runtime-Slayers/carotid-ultrasound-deep-fusion/HEAD)
+<!-- ZENODO_DOI_BADGE -->
+<!-- SWHID_BADGE -->
+<!-- RRID_BADGE -->
+<!-- BIOTOOLS_BADGE -->
+<!-- OSF_BADGE -->
+<!-- OPENSSF_BEST_PRACTICES_BADGE -->
+<!-- READTHEDOCS_BADGE -->
+<!-- PREPRINT_OR_JOSS_BADGE -->
+<!-- STANDARDS_BADGES_END -->
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Track: Architecture-Defining Core](https://img.shields.io/badge/Track-Architecture--Defining%20Core-103A66.svg)](docs/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)

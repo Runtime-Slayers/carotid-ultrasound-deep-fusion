@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "carotid-ultrasound-deep-fusion"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/carotid-ultrasound-deep-fusion)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/carotid-ultrasound-deep-fusion"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "MIT"
